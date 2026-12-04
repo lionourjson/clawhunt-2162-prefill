@@ -28,7 +28,7 @@ python -m pytest
 
 Tests use PostgreSQL, exercise the real HTTP route, and clear only rows from `prefill_logs` in that isolated database. They cover successful prefill, contact and content rejection, gateway timeout and error degradation, minute and daily limits, member isolation and role checks, hash-only audit data, and absence of a resource write path.
 
-Latest recorded run (2026-12-04): `alembic upgrade head` exited successfully against the isolated PostgreSQL test database, followed by `python -m pytest -v` with `DATABASE_URL` set to that database. Result: **9 passed, 1 warning** on Python 3.14.3 and pytest 8.4.2. The warning is Starlette's deprecation notice about using `httpx` with `starlette.testclient`.
+Delivery verification run (2026-12-04): `alembic upgrade head` exited successfully against the isolated PostgreSQL test database, followed by `python -m pytest -v` with `DATABASE_URL` set to that database. Result: **9 passed, 1 warning** on Python 3.14.3 and pytest 8.4.2. The warning is Starlette's deprecation notice about using `httpx` with `starlette.testclient`.
 
 ## Data handling and boundaries
 
